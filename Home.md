@@ -6,3 +6,11 @@ Welcome to the AnotherRepo wiki!
 
 
 [Another Page](AnotherPage)
+
+```mermaid
+graph TB
+    it(integration test) --> st(sanity test)
+    it --> nst(non-sanity test)
+    st --> pct(pre-commit test)
+    st --> et(extended tests)
+```
